@@ -1,12 +1,296 @@
 <!doctype html>
-<html lang="vi">
+<html lang="vi" class="scroll-smooth">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta http-equiv="refresh" content="0; url=pages/index.html">
-        <title>Lê Hoàng Khôi</title>
+        <title>Lê Hoàng Khôi — Nhật Ký Hình Ảnh</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="assets/css/style.css">
     </head>
-    <body>
-        <a href="pages/index.html">Xem website của Lê Hoàng Khôi</a>
+    <body class="bg-[#FFF8F6] text-[#281714] antialiased selection:bg-[#B32000] selection:text-[#FFFFFF]">
+        <a href="#main-content" class="skip-link">Bỏ qua điều hướng</a>
+        <header id="home" class="relative w-full bg-[#1F0F0C] text-[#FBDCD5] overflow-hidden flex flex-col justify-between">
+            <nav aria-label="Điều hướng chính" class="relative z-20 w-full max-w-[1440px] mx-auto px-6 md:px-8 py-6 flex items-center justify-between border-b border-[#5C403A]/40">
+                <a href="#home" class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-[#FF5633] text-[#1F0F0C] font-code text-xs leading-4 tracking-[0.5px] font-medium uppercase hover:opacity-90 transition-opacity duration-200">
+                    <span>LÊ HOÀNG KHÔI // TOBI</span>
+                </a>
+                <div class="hidden lg:flex items-center gap-6">
+                    <a href="#identity" class="text-xs leading-4 tracking-[0.8px] font-semibold uppercase text-[#FBDCD5] hover:text-[#FF5633] transition-colors duration-200">
+                        <span>Bản Sắc</span>
+                    </a>
+                    <a href="#style" class="text-xs leading-4 tracking-[0.8px] font-semibold uppercase text-[#FBDCD5] hover:text-[#B7C4FF] transition-colors duration-200">
+                        <span>Phong Cách</span>
+                    </a>
+                    <a href="#lens" class="text-xs leading-4 tracking-[0.8px] font-semibold uppercase text-[#FBDCD5] hover:text-[#4EDEA3] transition-colors duration-200">
+                        <span>Ống Kính</span>
+                    </a>
+                    <a href="#about" class="text-xs leading-4 tracking-[0.8px] font-semibold uppercase text-[#FBDCD5] hover:text-[#FF5633] transition-colors duration-200">
+                        <span>Về Tôi</span>
+                    </a>
+                    <a href="#journal" class="text-xs leading-4 tracking-[0.8px] font-semibold uppercase text-[#FBDCD5] hover:text-[#B7C4FF] transition-colors duration-200">
+                        <span>Nhật Ký</span>
+                    </a>
+                    <a href="#connect" class="text-xs leading-4 tracking-[0.8px] font-semibold uppercase text-[#FBDCD5] hover:text-[#4EDEA3] transition-colors duration-200">
+                        <span>Kết Nối</span>
+                    </a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="hidden sm:flex items-center gap-2 text-[#FBDCD5]">
+                        <a href="https://www.instagram.com/_tobi.kun_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram của Lê Hoàng Khôi" class="w-9 h-9 rounded-full bg-[#2C1B18] flex items-center justify-center hover:bg-[#FF5633] hover:text-[#1F0F0C] transition-colors duration-200">
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"></path></svg>
+                        </a>
+                    </div>
+
+                    <details class="mobile-menu relative lg:hidden">
+                        <summary aria-label="Menu điều hướng" class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-[#5C403A] bg-[#2C1B18] hover:bg-[#FF5633]">
+                            <svg class="icon text-base leading-6 font-semibold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+                        </summary>
+                        <nav aria-label="Điều hướng di động" class="absolute right-0 top-full z-30 mt-3 flex w-56 flex-col rounded-[20px] border border-[#5C403A] bg-[#2C1B18] p-6 text-sm shadow-xl">
+                            <a href="#identity" class="py-2 hover:text-[#FF5633]">Bản Sắc</a>
+                            <a href="#style" class="py-2 hover:text-[#FF5633]">Phong Cách</a>
+                            <a href="#lens" class="py-2 hover:text-[#FF5633]">Ống Kính</a>
+                            <a href="#about" class="py-2 hover:text-[#FF5633]">Về Tôi</a>
+                            <a href="#journal" class="py-2 hover:text-[#FF5633]">Nhật Ký</a>
+                            <a href="#connect" class="py-2 hover:text-[#FF5633]">Kết Nối</a>
+                        </nav>
+                    </details>
+                </div>
+            </nav>
+            <div class="w-full max-w-[1440px] mx-auto px-6 md:px-8 py-14 md:py-24 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-6 flex flex-col gap-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-[#1D4ED8] text-[#FFFFFF] self-start">
+                        <span class="font-code text-xs leading-4 tracking-[0.5px] font-medium uppercase tabular-nums">LÊ HOÀNG KHÔI — NHẬT KÝ HÌNH ẢNH</span>
+                    </div>
+                    <h1 class="hero-title text-[#FBDCD5] text-balance">
+                        Lê Hoàng <span class="font-headline italic text-[#FF5633]">Khôi</span>
+                    </h1>
+                    <p class="text-lg leading-7 font-normal text-[#E5BEB5] max-w-md text-pretty">
+                        Một góc nhỏ lưu giữ hình ảnh, phong cách và những khoảnh khắc của mình — Lê Hoàng Khôi.
+                    </p>
+                    <a href="#identity" class="inline-flex items-center gap-2 px-6 py-4 rounded-full bg-[#FF5633] text-[#1F0F0C] text-xs leading-4 tracking-[0.8px] font-semibold uppercase self-start hover:opacity-90 transition-opacity duration-200">
+                        <span>Xem Bộ Sưu Tập</span>
+                        <svg class="icon text-base leading-6 font-semibold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg>
+                    </a>
+                </div>
+                <div class="lg:col-span-6 grid grid-cols-2 gap-4 items-center">
+                    <figure class="group">
+                        <div class="overflow-hidden rounded-[20px] bg-[#2C1B18] border-2 border-[#5C403A]/40">
+                            <img decoding="async" fetchpriority="high" src="assets/images/le-hoang-khoi-hero-denim.jpg" alt="Lê Hoàng Khôi diện denim đen và boots nâu trước cửa quán" class="w-full aspect-[4/5] object-cover object-bottom transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                        </div>
+                        <figcaption class="mt-1 font-code text-xs leading-4 tracking-[0.5px] font-medium text-[#E5BEB5] uppercase">FRAME 01 — DENIM</figcaption>
+                    </figure>
+
+                    <div class="flex flex-col gap-4">
+                        <figure class="group">
+                            <div class="overflow-hidden rounded-[20px] bg-[#2C1B18] border-2 border-[#5C403A]/40">
+                                <img decoding="async" loading="lazy" src="assets/images/le-hoang-khoi-cafe.jpg" alt="Lê Hoàng Khôi trong trang phục đen tại quán cà phê" class="w-full aspect-square object-cover transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                            </div>
+                        </figure>
+                        <figure class="group">
+                            <div class="overflow-hidden rounded-[20px] bg-[#2C1B18] border-2 border-[#5C403A]/40">
+                                <img decoding="async" loading="lazy" src="assets/images/goc-quan-phong-cach-nhat.jpg" alt="Biển hiệu và rèm quán phong cách Nhật trong bộ ảnh của Khôi" class="w-full aspect-[4/3] object-cover transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                            </div>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main id="main-content">
+            <section id="identity" aria-labelledby="gallery-heading" class="w-full max-w-[1440px] mx-auto px-6 md:px-8 py-14">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+                    <div>
+                        <span class="inline-block px-4 py-1 rounded-full bg-[#DCE1FF] text-[#001551] font-code text-xs leading-4 tracking-[0.5px] font-medium uppercase mb-1">01 / BỘ SƯU TẬP</span>
+                        <h2 id="gallery-heading" class="section-title text-[#281714]">
+                            Sắc Màu <span class="font-headline italic text-[#B32000]">Bản Thân</span>
+                        </h2>
+                    </div>
+                    <nav aria-label="Danh mục ảnh" class="gallery-tabs flex flex-wrap items-center gap-1">
+                        <a href="#identity" class="gallery-tab rounded-full px-4 py-1 text-xs font-semibold uppercase leading-4 tracking-[0.8px]">Bản Sắc</a>
+                        <a href="#lens" class="gallery-tab rounded-full px-4 py-1 text-xs font-semibold uppercase leading-4 tracking-[0.8px]">Ống Kính</a>
+                        <a href="#journal" class="gallery-tab rounded-full px-4 py-1 text-xs font-semibold uppercase leading-4 tracking-[0.8px]">Nhật Ký</a>
+                    </nav>
+                </div>
+                <div id="tab-identity" class="gallery-panel grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4 items-stretch">
+                    <figure class="lg:col-span-4 group">
+                        <div class="overflow-hidden rounded-[20px] bg-[#FFE9E5] h-full">
+                            <img decoding="async" loading="lazy" src="assets/images/le-hoang-khoi-ao-do.jpg" alt="Lê Hoàng Khôi mặc áo đỏ và quần jeans ống rộng" class="w-full aspect-[4/5] object-cover transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                        </div>
+                    </figure>
+                    <figure class="lg:col-span-5 group">
+                        <div class="overflow-hidden rounded-[20px] bg-[#FFE9E5] h-full">
+                            <img decoding="async" loading="lazy" src="assets/images/le-hoang-khoi-streetwear.jpg" alt="Lê Hoàng Khôi phối áo màu kem, quần họa tiết và giày nhiều màu" class="w-full aspect-[4/3] lg:aspect-auto lg:h-full object-cover object-[center_35%] transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                        </div>
+                    </figure>
+                    <div class="sm:col-span-2 lg:col-span-3 grid grid-cols-2 lg:grid-cols-1 gap-4">
+                        <figure class="group">
+                            <div class="overflow-hidden rounded-[20px] bg-[#FFE9E5]">
+                                <img decoding="async" loading="lazy" src="assets/images/goc-quan-phong-cach-nhat.jpg" alt="Biển hiệu và rèm quán phong cách Nhật trong bộ ảnh của Khôi" class="w-full aspect-[4/3] object-cover transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                            </div>
+                        </figure>
+                        <figure class="group">
+                            <div class="overflow-hidden rounded-[20px] bg-[#FFE9E5]">
+                                <img decoding="async" loading="lazy" src="assets/images/le-hoang-khoi-cafe.jpg" alt="Lê Hoàng Khôi trong trang phục đen tại quán cà phê" class="w-full aspect-[4/3] object-cover transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                            </div>
+                        </figure>
+                    </div>
+                </div>
+                <div id="lens" class="gallery-panel grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <figure class="group">
+                        <div class="overflow-hidden rounded-[20px] bg-[#FFE9E5]">
+                            <img decoding="async" loading="lazy" src="assets/images/lawson-va-ngon-nui.jpg" alt="Khung cảnh ngọn núi phía sau cửa hàng Lawson trong bộ ảnh của Khôi" class="w-full aspect-[4/5] object-cover transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                        </div>
+                        <figcaption class="mt-1 font-code text-xs leading-4 tracking-[0.5px] font-medium text-[#5C403A] uppercase">LAWSON &amp; NGỌN NÚI</figcaption>
+                    </figure>
+                    <figure class="group">
+                        <div class="overflow-hidden rounded-[20px] bg-[#FFE9E5]">
+                            <img decoding="async" loading="lazy" src="assets/images/goc-cafe-ghe-banh.jpg" alt="Góc phòng với ghế bành và đèn vàng trong bộ ảnh của Khôi" class="w-full aspect-[4/5] object-cover transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                        </div>
+                        <figcaption class="mt-1 font-code text-xs leading-4 tracking-[0.5px] font-medium text-[#5C403A] uppercase">GÓC NGỒI YÊN TĨNH</figcaption>
+                    </figure>
+                    <figure class="group">
+                        <div class="overflow-hidden rounded-[20px] bg-[#FFE9E5]">
+                            <img decoding="async" loading="lazy" src="assets/images/khong-gian-cafe.jpg" alt="Không gian quán cà phê với bàn ghế gỗ và ánh đèn ấm" class="w-full aspect-[4/5] object-cover transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                        </div>
+                        <figcaption class="mt-1 font-code text-xs leading-4 tracking-[0.5px] font-medium text-[#5C403A] uppercase">ÁNH ĐÈN &amp; GỖ</figcaption>
+                    </figure>
+                    <figure class="group">
+                        <div class="overflow-hidden rounded-[20px] bg-[#FFE9E5]">
+                            <img decoding="async" loading="lazy" src="assets/images/chi-tiet-quan-nhat.jpg" alt="Áp phích và chi tiết trang trí trước quán phong cách Nhật" class="w-full aspect-[4/5] object-cover transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                        </div>
+                        <figcaption class="mt-1 font-code text-xs leading-4 tracking-[0.5px] font-medium text-[#5C403A] uppercase">CHI TIẾT PHỐ</figcaption>
+                    </figure>
+                </div>
+                <div id="journal" class="gallery-panel grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <article class="flex flex-col gap-2">
+                        <figure class="group">
+                            <div class="overflow-hidden rounded-[20px] bg-[#FFE9E5]">
+                                <img decoding="async" loading="lazy" src="assets/images/khoanh-khac-studio.jpg" alt="Khung hình hai người trong bộ ảnh của Lê Hoàng Khôi" class="w-full aspect-[16/10] object-cover transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                            </div>
+                        </figure>
+                        <span class="font-code text-xs leading-4 tracking-[0.5px] font-medium uppercase text-[#1D4ED8] tabular-nums">KHOẢNH KHẮC — STUDIO</span>
+                        <h3 class="text-[26px] leading-8 tracking-[-0.2px] font-normal text-[#281714]">Những khoảnh khắc muốn giữ</h3>
+                        <p class="text-sm leading-[22px] font-normal text-[#5C403A] text-pretty">Một vài khung hình nhỏ, để nhớ về những ngày thật vui và những người đã cùng xuất hiện trong câu chuyện của mình.</p>
+                    </article>
+                    <article class="flex flex-col gap-2">
+                        <figure class="group">
+                            <div class="overflow-hidden rounded-[20px] bg-[#FFE9E5]">
+                                <img decoding="async" loading="lazy" src="assets/images/lawson-va-ngon-nui.jpg" alt="Khung cảnh ngọn núi phía sau cửa hàng Lawson trong bộ ảnh của Khôi" class="w-full aspect-[16/10] object-cover transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                            </div>
+                        </figure>
+                        <span class="font-code text-xs leading-4 tracking-[0.5px] font-medium uppercase text-[#B32000] tabular-nums">MỘT GÓC NHÌN — LAWSON</span>
+                        <h3 class="text-[26px] leading-8 tracking-[-0.2px] font-normal text-[#281714]">Dừng lại trước một khung hình</h3>
+                        <p class="text-sm leading-[22px] font-normal text-[#5C403A] text-pretty">Giữa những lần dạo bước, có những góc nhỏ khiến mình muốn dừng lại và lưu vào nhật ký hình ảnh.</p>
+                    </article>
+                </div>
+            </section>
+            <section id="style" class="w-full bg-[#1D4ED8] text-[#FFFFFF] py-14">
+                <div class="max-w-[1440px] mx-auto px-6 md:px-8 mb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
+                    <div>
+                        <span class="inline-block px-4 py-1 rounded-full bg-[#FF5633] text-[#1F0F0C] font-code text-xs leading-4 tracking-[0.5px] font-medium uppercase mb-1">02 / PHONG CÁCH</span>
+                        <h2 class="section-title text-[#FFFFFF]">
+                            Phối Màu &amp; <span class="font-headline italic">Tự Do</span>
+                        </h2>
+                    </div>
+                    <blockquote class="border-l-4 border-[#6FFBBE] pl-4 max-w-md">
+                        <p class="font-headline text-[26px] leading-8 tracking-[-0.2px] font-normal text-[#FFFFFF] italic text-pretty">
+                            “Thời trang là cuộc chơi của màu sắc và cảm xúc mỗi sáng.”
+                        </p>
+                    </blockquote>
+                </div>
+
+                <div class="max-w-[1440px] mx-auto px-6 md:px-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <figure class="group">
+                        <div class="overflow-hidden rounded-[28px] bg-[#2C1B18]">
+                            <img decoding="async" loading="lazy" src="assets/images/le-hoang-khoi-look-ao-do.jpg" alt="Trang phục áo đỏ, mũ đen và quần jeans rộng của Lê Hoàng Khôi" class="w-full aspect-[3/4] object-cover object-bottom transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                        </div>
+                        <figcaption class="mt-1 font-code text-xs leading-4 tracking-[0.5px] font-medium text-[#FFFFFF]/90 uppercase">LOOK 01 — SẮC ĐỎ</figcaption>
+                    </figure>
+                    <figure class="group">
+                        <div class="overflow-hidden rounded-[28px] bg-[#2C1B18]">
+                            <img decoding="async" loading="lazy" src="assets/images/le-hoang-khoi-look-denim.jpg" alt="Lê Hoàng Khôi phối áo khoác và quần denim đen cùng boots nâu" class="w-full aspect-[3/4] object-cover object-bottom transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                        </div>
+                        <figcaption class="mt-1 font-code text-xs leading-4 tracking-[0.5px] font-medium text-[#FFFFFF]/90 uppercase">LOOK 02 — DENIM</figcaption>
+                    </figure>
+                    <figure class="group">
+                        <div class="overflow-hidden rounded-[28px] bg-[#2C1B18]">
+                            <img decoding="async" loading="lazy" src="assets/images/le-hoang-khoi-look-tong-den.jpg" alt="Lê Hoàng Khôi với áo khoác đen, quần lửng rộng và túi xách" class="w-full aspect-[3/4] object-cover object-bottom transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                        </div>
+                        <figcaption class="mt-1 font-code text-xs leading-4 tracking-[0.5px] font-medium text-[#FFFFFF]/90 uppercase">LOOK 03 — TÔNG ĐEN</figcaption>
+                    </figure>
+                </div>
+            </section>
+            <section id="about" class="w-full bg-[#FFF0EE] py-14">
+                <div class="max-w-[1440px] mx-auto px-6 md:px-8 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                    <figure class="md:col-span-4 group">
+                        <div class="overflow-hidden rounded-[28px] bg-[#FFE9E5]">
+                            <img decoding="async" loading="lazy" src="assets/images/le-hoang-khoi-gioi-thieu.jpg" alt="Lê Hoàng Khôi trong trang phục đen bên cửa gỗ" class="w-full aspect-[4/3] md:aspect-[4/5] object-cover transition-transform duration-[450ms] photo-image group-hover:scale-[1.02]">
+                        </div>
+                    </figure>
+
+                    <div class="md:col-span-8 flex flex-col gap-4">
+                        <span class="inline-block px-4 py-1 rounded-full bg-[#B32000] text-[#FFFFFF] font-code text-xs leading-4 tracking-[0.5px] font-medium uppercase self-start">03 / VỀ TÔI</span>
+                        <h2 class="section-title text-[#281714] text-balance">
+                            Sống hết mình với <span class="font-headline italic text-[#B32000]">cảm hứng</span>.
+                        </h2>
+                        <p class="text-lg leading-7 font-normal text-[#281714] max-w-prose text-pretty">
+                            Mình là Lê Hoàng Khôi, bạn cũng có thể gọi mình là Tobi. Đây là nơi mình lưu lại những hình ảnh và khoảnh khắc muốn giữ lại. Bạn có thể tìm mình trên Instagram @_tobi.kun_.
+                        </p>
+                        <div class="flex flex-wrap gap-2 pt-1">
+                            <span class="px-4 py-1 rounded-full bg-[#DCE1FF] text-[#001551] font-code text-xs leading-4 tracking-[0.5px] font-medium">HÌNH ẢNH CÁ NHÂN</span>
+                            <span class="px-4 py-1 rounded-full bg-[#6FFBBE] text-[#002113] font-code text-xs leading-4 tracking-[0.5px] font-medium">PHONG CÁCH</span>
+                            <span class="px-4 py-1 rounded-full bg-[#FFE2DC] text-[#281714] font-code text-xs leading-4 tracking-[0.5px] font-medium">KHOẢNH KHẮC</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer id="connect" class="w-full bg-[#1F0F0C] text-[#FBDCD5]">
+            <div class="max-w-[1440px] mx-auto px-6 md:px-8 py-14">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                    <div class="md:col-span-6 flex flex-col gap-4">
+                        <span class="inline-block px-4 py-1 rounded-full bg-[#FF5633] text-[#1F0F0C] font-code text-xs leading-4 tracking-[0.5px] font-medium uppercase self-start">04 / KẾT NỐI</span>
+                        <h2 class="section-title text-[#FBDCD5] text-balance">
+                            Nhắn cho mình nhé.
+                        </h2>
+                        <div class="flex flex-wrap items-center gap-6 pt-1">
+                            <a href="https://www.instagram.com/_tobi.kun_/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs leading-4 tracking-[0.8px] font-semibold uppercase text-[#FBDCD5] hover:text-[#FF5633] transition-colors duration-200">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"></path></svg>
+                                <span>Instagram</span>
+                            </a>
+                        </div>
+
+                        <a href="https://www.instagram.com/_tobi.kun_/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-4 py-1 text-[#FBDCD5] hover:text-[#FF5633] transition-colors duration-200 text-left self-start">
+                            <span class="text-[26px] leading-8 tracking-[-0.2px] font-normal">@_tobi.kun_</span>
+                            <svg class="icon text-base leading-6 font-semibold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                        </a>
+                    </div>
+
+                    <div class="md:col-span-6 grid grid-cols-2 sm:grid-cols-4 gap-2">
+                        <figure class="overflow-hidden rounded-[20px] bg-[#2C1B18] group">
+                            <img decoding="async" loading="lazy" src="assets/images/le-hoang-khoi-ao-do.jpg" alt="Lê Hoàng Khôi mặc áo đỏ và quần jeans ống rộng" class="w-full aspect-square object-cover transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                        </figure>
+                        <figure class="overflow-hidden rounded-[20px] bg-[#2C1B18] group">
+                            <img decoding="async" loading="lazy" src="assets/images/le-hoang-khoi-streetwear.jpg" alt="Lê Hoàng Khôi phối áo màu kem, quần họa tiết và giày nhiều màu" class="w-full aspect-square object-cover object-[center_35%] transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                        </figure>
+                        <figure class="overflow-hidden rounded-[20px] bg-[#2C1B18] group">
+                            <img decoding="async" loading="lazy" src="assets/images/goc-cafe-ghe-banh.jpg" alt="Góc phòng với ghế bành và đèn vàng trong bộ ảnh của Khôi" class="w-full aspect-square object-cover transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                        </figure>
+                        <figure class="overflow-hidden rounded-[20px] bg-[#2C1B18] group">
+                            <img decoding="async" loading="lazy" src="assets/images/le-hoang-khoi-gioi-thieu.jpg" alt="Lê Hoàng Khôi trong trang phục đen bên cửa gỗ" class="w-full aspect-square object-cover transition-transform duration-[450ms] photo-image group-hover:scale-[1.03]">
+                        </figure>
+                    </div>
+                </div>
+
+                <div class="pt-6 mt-6 border-t border-[#5C403A]/40 flex flex-col sm:flex-row items-center justify-between gap-2">
+                    <span class="font-code text-xs leading-4 tracking-[0.5px] font-medium uppercase text-[#E5BEB5]">© 2026 LÊ HOÀNG KHÔI — BẢN QUYỀN ĐƯỢC BẢO LƯU</span>
+                    <span class="font-code text-xs leading-4 tracking-[0.5px] font-medium uppercase text-[#E5BEB5]">PHIÊN BẢN SẮC MÀU</span>
+                </div>
+            </div>
+        </footer>
+
     </body>
 </html>
