@@ -1,0 +1,135 @@
+body {
+    font-family: "Instrument Sans", sans-serif;
+}
+
+.font-headline {
+    font-family: "Instrument Serif", serif;
+}
+
+.font-code {
+    font-family: "Source Code Pro", monospace;
+}
+
+.hero-title {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 36px;
+    letter-spacing: -0.8px;
+}
+
+.section-title {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 34px;
+    letter-spacing: -0.6px;
+}
+
+.icon {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    flex-shrink: 0;
+    vertical-align: middle;
+}
+
+.photo-image {
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mobile-menu summary {
+    list-style: none;
+}
+
+.mobile-menu summary::-webkit-details-marker {
+    display: none;
+}
+
+.gallery-panel {
+    scroll-margin-top: 120px;
+}
+
+#lens,
+#journal {
+    display: none;
+}
+
+#lens:target,
+#journal:target {
+    display: grid;
+}
+
+#identity:has(#lens:target, #journal:target) #tab-identity {
+    display: none;
+}
+
+.gallery-tab {
+    background-color: #ffe9e5;
+    color: #5c403a;
+    transition: background-color 200ms, color 200ms;
+}
+
+.gallery-tab:hover {
+    background-color: #ffe2dc;
+}
+
+.gallery-tab[href="#identity"],
+#identity:has(#lens:target) .gallery-tab[href="#lens"],
+#identity:has(#journal:target) .gallery-tab[href="#journal"] {
+    background-color: #b32000;
+    color: #fff;
+}
+
+#identity:has(#lens:target, #journal:target) .gallery-tab[href="#identity"] {
+    background-color: #ffe9e5;
+    color: #5c403a;
+}
+
+html {
+    scroll-padding-top: 24px;
+}
+
+a:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #ff5633;
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 100;
+    transform: translateY(-200%);
+    padding: 12px 20px;
+    border-radius: 12px;
+    background-color: #ff5633;
+    color: #1f0f0c;
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+@media (min-width: 768px) {
+    .hero-title {
+        font-size: 88px;
+        line-height: 90px;
+        letter-spacing: -2.6px;
+    }
+
+    .section-title {
+        font-size: 56px;
+        line-height: 60px;
+        letter-spacing: -1.5px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .photo-image {
+        transition: none;
+    }
+}
